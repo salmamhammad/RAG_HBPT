@@ -61,7 +61,7 @@ Dashboard / API
 | Structured Data Encoder | MLP |
 | Time-Series Encoder | Transformer |
 | Connectivity Encoder | GAT |
-| Patient Representation | 768-D Embedding |
+| Patient Representation | Dynamic Embedding |
 | Treatment Branch | Residual DNN |
 | Control Branch | Mixture-of-Experts |
 | CATE Head | Siamese Architecture |
